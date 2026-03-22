@@ -30,7 +30,9 @@ Run the Streamlit app:
 streamlit run app.py
 Use the sidebar to select laptop specifications.
 Click Predict Price to see the predicted price in ₹.
+
 Folder Structure
+
 Laptop-Price-Predictor/
 │
 ├── app.py               # Streamlit app code
@@ -38,6 +40,8 @@ Laptop-Price-Predictor/
 ├── df_joblib.pkl        # Processed dataframe for dropdowns
 ├── requirements.txt     # Python dependencies
 └── README.md            # This file
+
+
 Notes
 Ensure the feature order matches the trained pipeline, otherwise predictions may fail.
 Only use valid dropdown/selectbox values to avoid errors.

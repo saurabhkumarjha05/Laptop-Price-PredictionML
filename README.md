@@ -34,11 +34,17 @@ Click Predict Price to see the predicted price in ₹.
 Folder Structure
 
 Laptop-Price-Predictor/
+
 │
+
 ├── app.py               # Streamlit app code
+
 ├── pipe_rf_joblib.pkl   # Trained Random Forest pipeline
+
 ├── df_joblib.pkl        # Processed dataframe for dropdowns
+
 ├── requirements.txt     # Python dependencies
+
 └── README.md            # This file
 
 
